@@ -107,7 +107,7 @@
     }
   ],
   "stats": ["commits", "prs", "contributions", "activeDays", "repos"],
-  "excludeRepos": ["agency-agents"],
+  "excludeRepos": ["agency-agents", "bositxonn"],
   "hideLanguages": [],
   "projects": [
     {
