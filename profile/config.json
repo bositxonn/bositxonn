@@ -1,0 +1,79 @@
+{
+  "username": "bositxonn",
+  "name": "BOSITXON",
+  "fullName": "Bositxon",
+  "role": "Back-end Developer",
+  "location": "Uzbekistan",
+  "avatar": {
+    "file": "avatar.png",
+    "crop": [125, 57, 230, 230],
+    "cells": 52,
+    "eye": {
+      "iris": [62.5, 116.4, 33.3],
+      "glint": [21.8, 10.4, 2.8],
+      "look": 48
+    }
+  },
+  "about": [
+    { "message": "feat: building an AI voice operator that answers phone calls", "date": "now" },
+    { "message": "feat: CRM, Telegram bots and mini apps for a travel company", "date": "2026" },
+    { "message": "release: JARVIS, an AI assistant that operates the PC by voice", "date": "Aug 2026" },
+    { "message": "release: StudySynth, AI quizzes generated from video lessons", "date": "Mar 2026" },
+    { "message": "collab: open to back-end and AI projects", "date": "always" },
+    { "message": "init: first commit on GitHub", "date": "Feb 2026" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Django", "icon": "django" },
+    { "name": "SQLAlchemy", "icon": "sqlalchemy" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Telegram", "icon": "telegram" },
+    { "name": "Git", "icon": "git" },
+    { "name": "OpenAI", "icon": "openai" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Gemini", "icon": "googlegemini" }
+  ],
+  "stats": ["commits", "prs", "contributions", "activeDays", "repos"],
+  "excludeRepos": ["agency-agents"],
+  "hideLanguages": [],
+  "projects": [
+    {
+      "repo": "Jarvis-",
+      "title": "JARVIS",
+      "description": "An AI assistant that operates your PC: opens apps, clicks, types and checks the result on screen.",
+      "language": "Python",
+      "tags": ["ai-agent", "voice", "automation"]
+    },
+    {
+      "repo": "STUDYSYNTH",
+      "title": "StudySynth",
+      "description": "E-learning platform on Django that turns video lessons into AI-generated quizzes.",
+      "language": "Python",
+      "tags": ["django", "ai", "e-learning"]
+    },
+    {
+      "repo": "MathAI",
+      "title": "MathAI",
+      "description": "Django calculator with derivatives, integrals and limits, plus a Gemini AI chat.",
+      "language": "Python",
+      "tags": ["django", "drf", "gemini"]
+    },
+    {
+      "repo": "telegram-e-commerce",
+      "title": "telegram-e-commerce",
+      "description": "Telegram shop bot on aiogram with Gemini-powered customer support and delivery.",
+      "language": "Python",
+      "tags": ["aiogram", "gemini", "bot"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@bositxonn", "url": "https://github.com/bositxonn", "icon": "github" }
+  ]
+}
