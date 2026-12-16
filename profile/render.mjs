@@ -489,7 +489,7 @@ async function projectsTitleCard() {
       `<rect class="tw" style="animation-delay:${r2(rand(i + 60) * 4)}s" x="${r2(cx + 26 + i * 13)}" y="35" width="9" height="9" rx="1.5" fill="${f}"/>`,
     );
   }
-  c.add(c.text(W - 24, 45, 'selected public repos', { size: 12.5, fill: P.muted, anchor: 'end' }));
+  c.add(c.text(W - 24, 45, 'selected projects', { size: 12.5, fill: P.muted, anchor: 'end' }));
   c.anim(`.cur{animation:blink 1.1s steps(1) infinite}${BLINK}.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:1}50%{opacity:.25}}`);
   return c.render();
 }
@@ -501,6 +501,12 @@ async function projectCard(p) {
   const desc = p.description ?? repo?.description ?? '';
   const c = new Card(HALF, H, `${title}: ${desc}`);
   c.add(c.text(24, 46, truncate(title, 29), { size: 17, weight: 700 }));
+  if (p.badge) {
+    const bx = 24 + Math.min(title.length, 29) * 17 * CHAR + 10;
+    const bw = p.badge.length * 10.5 * CHAR + 16;
+    c.add(`<rect x="${r2(bx)}" y="31.5" width="${r2(bw)}" height="19" rx="9.5" fill="none" stroke="${P.g2}"/>`);
+    c.add(c.text(bx + bw / 2, 45, p.badge, { size: 10.5, fill: P.g3, anchor: 'middle' }));
+  }
 
   // 5x5 mirrored identicon from the repo name.
   const h = hash(p.repo);
@@ -525,10 +531,19 @@ async function projectCard(p) {
   }
   for (const tag of p.tags ?? []) {
     const tw = tag.length * 10.5 * CHAR + 16;
-    if (x + tw > HALF - 70) break;
+    if (x + tw > HALF - (p.private ? 100 : 70)) break;
     c.add(`<rect x="${r2(x)}" y="${by - 13.5}" width="${r2(tw)}" height="19" rx="9.5" fill="${P.panel}" stroke="${P.panelBorder}"/>`);
     c.add(c.text(x + tw / 2, by, tag, { size: 10.5, fill: P.muted, anchor: 'middle' }));
     x += tw + 6;
+  }
+  if (p.private) {
+    const label = 'private';
+    const lx = HALF - 24 - label.length * 11.5 * CHAR;
+    c.add(
+      `<path transform="translate(${r2(lx - 16)} ${by - 11}) scale(.5)" fill="${P.muted}" d="M17 9V7a5 5 0 0 0-10 0v2a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Zm-8-2a3 3 0 0 1 6 0v2H9V7Z"/>`,
+    );
+    c.add(c.text(HALF - 24, by, label, { size: 11.5, fill: P.muted, anchor: 'end' }));
+    return c.render();
   }
   const stars = repo?.stars ?? 0;
   if (!stars) return c.render();
@@ -603,7 +618,7 @@ const streak = await save('streak', await streakCard(), 'Contributions in the la
 const projTitle = await save('projects', await projectsTitleCard(), 'Projects', profileUrl, '100%');
 const projects = [];
 for (const [i, p] of config.projects.entries())
-  projects.push(await save(`project-${i + 1}`, await projectCard(p), `${p.title ?? p.repo}: ${p.description ?? ''}`, `${profileUrl}/${p.repo}`, '49%'));
+  projects.push(await save(`project-${i + 1}`, await projectCard(p), `${p.title ?? p.repo}: ${p.description ?? ''}`, p.url ?? (p.private ? profileUrl : `${profileUrl}/${p.repo}`), '49%'));
 const links = [];
 for (const [i, l] of (config.links ?? []).entries())
   links.push(await save(`link-${i + 1}`, await linkCard(l), `${l.label}: ${l.handle}`, l.url, '23%'));

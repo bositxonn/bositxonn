@@ -3,7 +3,7 @@
   "name": "BOSITXON",
   "fullName": "Bositxon",
   "role": "Back-end Developer",
-  "location": "Uzbekistan",
+  "location": "Tashkent, Uzbekistan",
   "avatar": {
     "file": "avatar.png",
     "crop": [125, 57, 230, 230],
@@ -15,35 +15,118 @@
     }
   },
   "about": [
-    { "message": "feat: building an AI voice operator that answers phone calls", "date": "now" },
-    { "message": "feat: CRM, Telegram bots and mini apps for a travel company", "date": "2026" },
-    { "message": "release: JARVIS, an AI assistant that operates the PC by voice", "date": "Aug 2026" },
-    { "message": "release: StudySynth, AI quizzes generated from video lessons", "date": "Mar 2026" },
-    { "message": "collab: open to back-end and AI projects", "date": "always" },
-    { "message": "init: first commit on GitHub", "date": "Feb 2026" }
+    {
+      "message": "feat: building an AI voice operator that answers phone calls",
+      "date": "now"
+    },
+    {
+      "message": "feat: Etihad TOP, a CRM for Umrah bookings with Telegram mini apps",
+      "date": "2026"
+    },
+    {
+      "message": "feat: TezKe, a Telegram marketplace for home services with escrow",
+      "date": "2026"
+    },
+    {
+      "message": "release: JARVIS, an AI assistant that operates the PC by voice",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "collab: open to back-end and AI projects",
+      "date": "always"
+    },
+    {
+      "message": "init: first commit on GitHub",
+      "date": "Feb 2026"
+    }
   ],
   "stack": [
-    { "name": "Python", "icon": "python" },
-    { "name": "FastAPI", "icon": "fastapi" },
-    { "name": "Django", "icon": "django" },
-    { "name": "SQLAlchemy", "icon": "sqlalchemy" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Redis", "icon": "redis" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Nginx", "icon": "nginx" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "Vue.js", "icon": "vuedotjs" },
-    { "name": "Telegram", "icon": "telegram" },
-    { "name": "Git", "icon": "git" },
-    { "name": "OpenAI", "icon": "openai" },
-    { "name": "Claude", "icon": "claude" },
-    { "name": "Gemini", "icon": "googlegemini" }
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Django",
+      "icon": "django"
+    },
+    {
+      "name": "SQLAlchemy",
+      "icon": "sqlalchemy"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Nginx",
+      "icon": "nginx"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Vue.js",
+      "icon": "vuedotjs"
+    },
+    {
+      "name": "Telegram",
+      "icon": "telegram"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "OpenAI",
+      "icon": "openai"
+    },
+    {
+      "name": "Claude",
+      "icon": "claude"
+    },
+    {
+      "name": "Gemini",
+      "icon": "googlegemini"
+    }
   ],
   "stats": ["commits", "prs", "contributions", "activeDays", "repos"],
   "excludeRepos": ["agency-agents"],
   "hideLanguages": [],
   "projects": [
+    {
+      "repo": "etihad-crm",
+      "title": "Etihad TOP CRM",
+      "description": "Umrah booking CRM: package builder, capacity-aware bookings, role-based access, audit trail and Telegram mini apps.",
+      "language": "TypeScript",
+      "tags": ["nestjs", "vue", "postgresql"],
+      "private": true,
+      "badge": "team"
+    },
+    {
+      "repo": "TezKe",
+      "title": "TezKe",
+      "description": "Telegram Mini App marketplace for home services in Uzbekistan: fixed price or offers, Click payments, escrow.",
+      "language": "TypeScript",
+      "tags": ["fastapi", "react", "postgis"],
+      "private": true
+    },
     {
       "repo": "Jarvis-",
       "title": "JARVIS",
@@ -74,6 +157,11 @@
     }
   ],
   "links": [
-    { "label": "GitHub", "handle": "@bositxonn", "url": "https://github.com/bositxonn", "icon": "github" }
+    {
+      "label": "GitHub",
+      "handle": "@bositxonn",
+      "url": "https://github.com/bositxonn",
+      "icon": "github"
+    }
   ]
 }
