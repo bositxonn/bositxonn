@@ -356,7 +356,7 @@ async function languagesCard() {
   const c = new Card(
     HALF,
     H,
-    'Top languages: ' + list.map((l) => `${l.name} ${Math.round(l.share * 100)}%`).join(', '),
+    'Top languages: ' + list.map((l) => `${l.name} ${Math.round(l.share * 100) < 1 ? '<1' : Math.round(l.share * 100)}%`).join(', '),
   );
   c.add(c.heading('languages'));
   const colors = ['#39d353', '#26a641', '#1b7f37', '#0f5f2c', '#0e4429'];
@@ -605,8 +605,9 @@ for (const f of await readdir(cardsDir)) if (f.endsWith('.svg')) await unlink(ne
 const out = [];
 const save = async (name, svg, alt, href, width) => {
   await writeFile(new URL(`${name}.svg`, cardsDir), svg);
-  out.push({ name, alt, href, width });
-  return { name, alt, href, width };
+  const item = { name, alt, href, width };
+  out.push(item);
+  return item;
 };
 
 const header = await save('header', await headerCard(), `${config.fullName}: ${config.role}${config.location ? ', ' + config.location : ''}`, profileUrl, '100%');
