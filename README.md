@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/bositxonn"><img src="profile/cards/streak.svg" alt="2088 contributions in the last year. Current streak 5 days, longest streak 20 days." width="100%"></a>
+<a href="https://github.com/bositxonn"><img src="profile/cards/streak.svg" alt="2088 contributions in the last year. Current streak 0 days, longest streak 20 days." width="100%"></a>
 </p>
 
 <p align="center">
