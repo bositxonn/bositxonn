@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/bositxonn"><img src="profile/cards/stats.svg" alt="GitHub stats: 251 commits, 153 PRs, 2121 contribs, 185 active days, 6 repos" width="49%"></a>
+<a href="https://github.com/bositxonn"><img src="profile/cards/stats.svg" alt="GitHub stats: 251 commits, 153 PRs, 2144 contribs, 186 active days, 6 repos" width="49%"></a>
 <a href="https://github.com/bositxonn"><img src="profile/cards/languages.svg" alt="Top languages: Python 79%, HTML 12%, CSS 8%, JavaScript 1%, Other &lt;1%" width="49%"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/bositxonn"><img src="profile/cards/streak.svg" alt="2121 contributions in the last year. Current streak 2 days, longest streak 20 days." width="100%"></a>
+<a href="https://github.com/bositxonn"><img src="profile/cards/streak.svg" alt="2144 contributions in the last year. Current streak 3 days, longest streak 20 days." width="100%"></a>
 </p>
 
 <p align="center">
